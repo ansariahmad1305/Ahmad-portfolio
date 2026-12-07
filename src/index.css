@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #0b0c0b;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #0b0c0b;
+}
+
+body,
+button,
+input,
+textarea {
+  font-family: "Manrope", sans-serif;
+}
+
+::selection {
+  background: #d8ff4e;
+  color: #0b0c0b;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0c0b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30342e;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d8ff4e;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
